@@ -1,0 +1,28 @@
+# ML Learning Lab | UISY
+
+Deutschsprachiges KI-Portfolio mit zehn interaktiven Lernmodulen und industriellen Anwendungsszenarien. Statische, responsive Oberfläche mit Suche, Fachgebietsfilter und Hell-/Dunkelmodus. Keine externe API für die Plattform.
+
+[Live-Plattform](https://uisy.github.io/ml-learning-lab/)
+
+## Module
+
+| Modul | Praxisbeispiel | Anwendung |
+|---|---|---|
+| Lineare Regression | Energieverbrauch prognostizieren | [Öffnen](https://uisy.github.io/linear-regression-visualizer/) |
+| Logistische Regression | Ausfallwahrscheinlichkeit schätzen | [Öffnen](https://uisy.github.io/logistic-regression-visualizer/) |
+| Decision Tree | Qualitätsentscheidungen erklären | [Öffnen](https://uisy.github.io/decision-tree-visualizer/) |
+| Random Forest | Robuste Fehlerklassifikation | [Öffnen](https://uisy.github.io/random-forest-visualizer/) |
+| Gradient Boosting | Prognosefehler iterativ reduzieren | [Öffnen](https://uisy.github.io/gradient-boosting-visualizer/) |
+| K-Nearest Neighbors | Ähnliche Maschinenzustände finden | [Öffnen](https://uisy.github.io/ml-learning-lab/knn.html) |
+| Klassifikationsmetriken | Übersehene Ausfälle gegen Fehlalarme abwägen | [Öffnen](https://uisy.github.io/classification-metrics-lab/) |
+| K-Means | Betriebszustände gruppieren | [Öffnen](https://uisy.github.io/k-means-playground/) |
+| PCA | Korrelierte Sensordaten verdichten | [Öffnen](https://uisy.github.io/pca-visualizer/) |
+| Feature Scaling | Drehzahl und Drehmoment vergleichbar machen | [Öffnen](https://uisy.github.io/feature-scaling-lab/) |
+
+## Architektur
+
+HTML, CSS und JavaScript ohne Build-Schritt. Neun eigenständige GitHub-Pages-Anwendungen werden verlinkt; KNN wird als unveränderte eigenständige HTML-Anwendung eingebunden, ohne das private Steuerungsrepository zu veröffentlichen. Die Module verwenden didaktische Beispiele; sie sind keine produktionsvalidierten Modelle.
+
+## Lokal starten
+
+`index.html` im Browser öffnen. Die neun extern verlinkten Module benötigen Internetzugang. KNN ist lokal verfügbar. Die zentrale Oberfläche speichert nur die Theme-Auswahl lokal.
