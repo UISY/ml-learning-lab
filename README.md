@@ -1,6 +1,6 @@
 # ML Learning Lab | UISY
 
-Deutschsprachiges KI-Portfolio mit elf interaktiven Lernmodulen und industriellen Anwendungsszenarien. Statische, responsive Oberfläche mit Suche, Fachgebietsfilter und Hell-/Dunkelmodus. Keine externe API für die Plattform.
+Deutschsprachiges KI-Portfolio mit zwölf interaktiven Lernmodulen und industriellen Anwendungsszenarien. Statische, responsive Oberfläche mit Suche, Fachgebietsfilter und Hell-/Dunkelmodus. Keine externe API für die Plattform.
 
 [Live-Plattform](https://uisy.github.io/ml-learning-lab/)
 
@@ -19,11 +19,12 @@ Deutschsprachiges KI-Portfolio mit elf interaktiven Lernmodulen und industrielle
 | PCA | Korrelierte Sensordaten verdichten | [Öffnen](https://uisy.github.io/pca-visualizer/) |
 | Feature Scaling | Drehzahl und Drehmoment vergleichbar machen | [Öffnen](https://uisy.github.io/feature-scaling-lab/) |
 | Support Vector Machine (SVM) | Qualitätsklassifikation mit Kerneln und Margin | [Öffnen](https://uisy.github.io/svm-playground/) |
+| Naive Bayes | Fehlerwahrscheinlichkeiten aus Sensordaten berechnen | [Öffnen](https://uisy.github.io/naive-bayes-playground/) |
 
 ## Architektur
 
-HTML, CSS und JavaScript ohne Build-Schritt. Zehn eigenständige GitHub-Pages-Anwendungen werden verlinkt; KNN wird als unveränderte eigenständige HTML-Anwendung eingebunden, ohne das private Steuerungsrepository zu veröffentlichen. Die Module verwenden didaktische Beispiele; sie sind keine produktionsvalidierten Modelle.
+HTML, CSS und JavaScript ohne Build-Schritt. Elf eigenständige GitHub-Pages-Anwendungen werden verlinkt; KNN wird als unveränderte eigenständige HTML-Anwendung eingebunden, ohne das private Steuerungsrepository zu veröffentlichen. Die Module verwenden didaktische Beispiele; sie sind keine produktionsvalidierten Modelle.
 
 ## Lokal starten
 
-`index.html` im Browser öffnen. Die zehn extern verlinkten Module benötigen Internetzugang. KNN ist lokal verfügbar. Die zentrale Oberfläche speichert nur die Theme-Auswahl lokal.
+`index.html` im Browser öffnen. Die elf extern verlinkten Module benötigen Internetzugang. KNN ist lokal verfügbar. Die zentrale Oberfläche speichert nur die Theme-Auswahl lokal.
