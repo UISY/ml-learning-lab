@@ -1,6 +1,6 @@
 # ML Learning Lab | UISY
 
-Deutschsprachiges KI-Portfolio mit dreizehn interaktiven Lernmodulen und industriellen Anwendungsszenarien. Statische, responsive Oberfläche mit Suche, Fachgebietsfilter und Hell-/Dunkelmodus. Keine externe API für die Plattform.
+Deutschsprachiges KI-Portfolio mit vierzehn interaktiven Lernmodulen und industriellen Anwendungsszenarien. Statische, responsive Oberfläche mit Suche, Fachgebietsfilter und Hell-/Dunkelmodus. Keine externe API für die Plattform.
 
 [Live-Plattform](https://uisy.github.io/ml-learning-lab/)
 
@@ -21,11 +21,12 @@ Deutschsprachiges KI-Portfolio mit dreizehn interaktiven Lernmodulen und industr
 | Support Vector Machine (SVM) | Qualitätsklassifikation mit Kerneln und Margin | [Öffnen](https://uisy.github.io/svm-playground/) |
 | Naive Bayes | Fehlerwahrscheinlichkeiten aus Sensordaten berechnen | [Öffnen](https://uisy.github.io/naive-bayes-playground/) |
 | Polynomial Regression | Überanpassung an synthetischen Prozessdaten erkennen | [Öffnen](https://uisy.github.io/polynomial-regression/) |
+| Ridge & Lasso | Korrelierte Sensoren und Merkmalsauswahl mit Regularisierung | [Öffnen](https://uisy.github.io/ridge-lasso-lab/) |
 
 ## Architektur
 
-HTML, CSS und JavaScript ohne Build-Schritt. Zwölf eigenständige GitHub-Pages-Anwendungen werden verlinkt; KNN wird als unveränderte eigenständige HTML-Anwendung eingebunden, ohne das private Steuerungsrepository zu veröffentlichen. Die Module verwenden didaktische Beispiele; sie sind keine produktionsvalidierten Modelle.
+HTML, CSS und JavaScript ohne Build-Schritt. Dreizehn eigenständige GitHub-Pages-Anwendungen werden verlinkt; KNN wird als unveränderte eigenständige HTML-Anwendung eingebunden, ohne das private Steuerungsrepository zu veröffentlichen. Die Module verwenden didaktische Beispiele; sie sind keine produktionsvalidierten Modelle.
 
 ## Lokal starten
 
-`index.html` im Browser öffnen. Die zwölf extern verlinkten Module benötigen Internetzugang. KNN ist lokal verfügbar. Die zentrale Oberfläche speichert nur die Theme-Auswahl lokal.
+`index.html` im Browser öffnen. Die dreizehn extern verlinkten Module benötigen Internetzugang. KNN ist lokal verfügbar. Die zentrale Oberfläche speichert nur die Theme-Auswahl lokal.
